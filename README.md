@@ -1,4 +1,4 @@
-# Early Exit BERT with EffNLP
+# Early Exit BERT
 
 This repository contains an implementation of Early Exit BERT, designed for efficient NLP inference. It allows the model to exit early at intermediate layers if it is confident enough, saving computation time.
 
